@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "../admin"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../inc"
+		},
+		{
+			"path": "../lang"
+		},
+		{
+			"path": "../tools"
+		},
+		{
+			"path": "../uploads"
+		}
+	]
+}

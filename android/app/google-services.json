@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "369797855907",
+    "project_id": "safezone-aa2",
+    "storage_bucket": "safezone-aa2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369797855907:android:0a9f7309e8233159cd9d16",
+        "android_client_info": {
+          "package_name": "com.example.safezone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS2YqWou3T13pJRHWyzWIllRz2r6_fQqc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
